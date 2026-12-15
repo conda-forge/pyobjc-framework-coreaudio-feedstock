@@ -67,19 +67,18 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
         vm_image: macOS-15
       osx_64_python3.15.____cp315t:
         CONFIG: osx_64_python3.15.____cp315t
-        UPLOAD_PACKAGES: 'True'
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: skip
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: false
-        tools_install_dir: ~/miniforge3
+||||||| 93a8eab
+      osx_arm64_channel_sourcesconda-forgeconda-forgelabelpython_rcpython3.15.____cp315:
+        CONFIG: osx_arm64_channel_sourcesconda-forgeconda-forgelabelpython_rcpython3.15.____cp315
+=======
         vm_image: macOS-15
       osx_arm64_python3.11.____cpython:
         CONFIG: osx_arm64_python3.11.____cpython
+>>>>>>> origin/main
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -87,9 +86,18 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
+        vm_image: macOS-15
+      osx_arm64_python3.11.____cpython:
+        CONFIG: osx_arm64_python3.11.____cpython
+||||||| 93a8eab
+      osx_arm64_channel_sourcesconda-forgepython3.11.____cpython:
+        CONFIG: osx_arm64_channel_sourcesconda-forgepython3.11.____cpython
+=======
         vm_image: macOS-15-arm64
       osx_arm64_python3.12.____cpython:
         CONFIG: osx_arm64_python3.12.____cpython
+>>>>>>> origin/main
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -97,9 +105,18 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
+        vm_image: macOS-15-arm64
+      osx_arm64_python3.12.____cpython:
+        CONFIG: osx_arm64_python3.12.____cpython
+||||||| 93a8eab
+      osx_arm64_channel_sourcesconda-forgepython3.12.____cpython:
+        CONFIG: osx_arm64_channel_sourcesconda-forgepython3.12.____cpython
+=======
         vm_image: macOS-15-arm64
       osx_arm64_python3.13.____cp313:
         CONFIG: osx_arm64_python3.13.____cp313
+>>>>>>> origin/main
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -107,9 +124,18 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
+        vm_image: macOS-15-arm64
+      osx_arm64_python3.13.____cp313:
+        CONFIG: osx_arm64_python3.13.____cp313
+||||||| 93a8eab
+      osx_arm64_channel_sourcesconda-forgepython3.13.____cp313:
+        CONFIG: osx_arm64_channel_sourcesconda-forgepython3.13.____cp313
+=======
         vm_image: macOS-15-arm64
       osx_arm64_python3.14.____cp314:
         CONFIG: osx_arm64_python3.14.____cp314
+>>>>>>> origin/main
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -117,9 +143,18 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
+        vm_image: macOS-15-arm64
+      osx_arm64_python3.14.____cp314:
+        CONFIG: osx_arm64_python3.14.____cp314
+||||||| 93a8eab
+      osx_arm64_channel_sourcesconda-forgepython3.14.____cp314:
+        CONFIG: osx_arm64_channel_sourcesconda-forgepython3.14.____cp314
+=======
         vm_image: macOS-15-arm64
       osx_arm64_python3.14.____cp314t:
         CONFIG: osx_arm64_python3.14.____cp314t
+>>>>>>> origin/main
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -127,6 +162,26 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
+        vm_image: macOS-15-arm64
+      osx_arm64_python3.14.____cp314t:
+        CONFIG: osx_arm64_python3.14.____cp314t
+||||||| 93a8eab
+      osx_arm64_channel_sourcesconda-forgepython3.14.____cp314t:
+        CONFIG: osx_arm64_channel_sourcesconda-forgepython3.14.____cp314t
+=======
+        vm_image: macOS-15-arm64
+      osx_arm64_python3.15.____cp315:
+        CONFIG: osx_arm64_python3.15.____cp315
+>>>>>>> origin/main
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+<<<<<<< HEAD
         vm_image: macOS-15-arm64
       osx_arm64_python3.15.____cp315:
         CONFIG: osx_arm64_python3.15.____cp315
@@ -148,6 +203,10 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15-arm64
+||||||| 93a8eab
+=======
+        vm_image: macOS-15-arm64
+>>>>>>> origin/main
   timeoutInMinutes: 360
   variables: {}
 
